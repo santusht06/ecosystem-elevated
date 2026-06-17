@@ -9,8 +9,44 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as MacbookRouteImport } from './routes/macbook'
+import { Route as IphoneRouteImport } from './routes/iphone'
+import { Route as IpadRouteImport } from './routes/ipad'
+import { Route as AppleWatchRouteImport } from './routes/apple-watch'
+import { Route as AirpodsRouteImport } from './routes/airpods'
 import { Route as IndexRouteImport } from './routes/index'
 
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MacbookRoute = MacbookRouteImport.update({
+  id: '/macbook',
+  path: '/macbook',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IphoneRoute = IphoneRouteImport.update({
+  id: '/iphone',
+  path: '/iphone',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IpadRoute = IpadRouteImport.update({
+  id: '/ipad',
+  path: '/ipad',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppleWatchRoute = AppleWatchRouteImport.update({
+  id: '/apple-watch',
+  path: '/apple-watch',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AirpodsRoute = AirpodsRouteImport.update({
+  id: '/airpods',
+  path: '/airpods',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -19,28 +55,116 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/airpods': typeof AirpodsRoute
+  '/apple-watch': typeof AppleWatchRoute
+  '/ipad': typeof IpadRoute
+  '/iphone': typeof IphoneRoute
+  '/macbook': typeof MacbookRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/airpods': typeof AirpodsRoute
+  '/apple-watch': typeof AppleWatchRoute
+  '/ipad': typeof IpadRoute
+  '/iphone': typeof IphoneRoute
+  '/macbook': typeof MacbookRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/airpods': typeof AirpodsRoute
+  '/apple-watch': typeof AppleWatchRoute
+  '/ipad': typeof IpadRoute
+  '/iphone': typeof IphoneRoute
+  '/macbook': typeof MacbookRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/airpods'
+    | '/apple-watch'
+    | '/ipad'
+    | '/iphone'
+    | '/macbook'
+    | '/sitemap.xml'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/airpods'
+    | '/apple-watch'
+    | '/ipad'
+    | '/iphone'
+    | '/macbook'
+    | '/sitemap.xml'
+  id:
+    | '__root__'
+    | '/'
+    | '/airpods'
+    | '/apple-watch'
+    | '/ipad'
+    | '/iphone'
+    | '/macbook'
+    | '/sitemap.xml'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AirpodsRoute: typeof AirpodsRoute
+  AppleWatchRoute: typeof AppleWatchRoute
+  IpadRoute: typeof IpadRoute
+  IphoneRoute: typeof IphoneRoute
+  MacbookRoute: typeof MacbookRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/macbook': {
+      id: '/macbook'
+      path: '/macbook'
+      fullPath: '/macbook'
+      preLoaderRoute: typeof MacbookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/iphone': {
+      id: '/iphone'
+      path: '/iphone'
+      fullPath: '/iphone'
+      preLoaderRoute: typeof IphoneRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ipad': {
+      id: '/ipad'
+      path: '/ipad'
+      fullPath: '/ipad'
+      preLoaderRoute: typeof IpadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/apple-watch': {
+      id: '/apple-watch'
+      path: '/apple-watch'
+      fullPath: '/apple-watch'
+      preLoaderRoute: typeof AppleWatchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/airpods': {
+      id: '/airpods'
+      path: '/airpods'
+      fullPath: '/airpods'
+      preLoaderRoute: typeof AirpodsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -53,6 +177,12 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AirpodsRoute: AirpodsRoute,
+  AppleWatchRoute: AppleWatchRoute,
+  IpadRoute: IpadRoute,
+  IphoneRoute: IphoneRoute,
+  MacbookRoute: MacbookRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
