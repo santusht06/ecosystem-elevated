@@ -1,1 +1,11 @@
-{"version":4,"routes":{"/category/iphone":{},"/category/macbook":{},"/category/ipad":{},"/category/apple-watch":{},"/category/airpods":{}},"dynamicRoutes":{"/category/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/category/[slug]","routeRegex":"^\\/category\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"e2fc7f8f273596ee3b33cc33244c8969","previewModeSigningKey":"69b58a1cc10cbae67cc3439c72d9dcbf364fd4285953c222173d735e440f996a","previewModeEncryptionKey":"c20d92033335c4d0b3ac198a65cabd00a949446260c2ddabdd390a790156417f"}}
+{
+  "version": 4,
+  "routes": {},
+  "dynamicRoutes": {},
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "6431f078947086b344400097b2679d1c",
+    "previewModeSigningKey": "425cde6e4a4adb3eb40b986c509ae9d4c706a8e875f2f132aca32bfad08656b0",
+    "previewModeEncryptionKey": "4b8f8f1ef272def934d09c9f1fb62d86deeaa85e689f8636a2fee49d6119a50a"
+  }
+}
