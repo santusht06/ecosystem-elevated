@@ -7,18 +7,45 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies
 node_modules
-dist
-dist-ssr
+jspm_packages
+
+# Next.js build output
+.next/
+out/
+
+# Nuxt/Nitro/Vinxi build output
 .output
 .vinxi
 .tanstack/**
 .nitro
+dist
+dist-ssr
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 *.local
 
 # Wrangler / Cloudflare
 .wrangler/
 .dev.vars
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.eggs/
 
 # Editor directories and files
 .vscode/*
