@@ -37,3 +37,23 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
 
 ## Scripts
 | Script | Description |
+|--------|-------------|
+| `dev`   | Starts the Next.js development server. |
+| `build` | Generates an optimized production build. |
+| `start` | Runs the production build. |
+| `lint`  | Executes ESLint checks. |
+
+## Technologies
+- **Next.js** – React framework for server‑side rendering and static site generation.  
+- **Tailwind CSS** – Utility‑first CSS framework.  
+- **Redux Toolkit** – State management.  
+- **React Hook Form** – Form handling with validation.  
+- **Framer Motion & GSAP** – Animations.  
+- **PostHog, Google Analytics, Sentry** – Monitoring and analytics.  
+- **Stripe & Razorpay** – Payment integrations.
+
+## Contributing
+Feel free to open issues or submit pull requests. Ensure that new code follows existing linting rules (`npm run lint`) and includes appropriate tests where applicable.
+
+## License
+This project is private and not licensed for public distribution.
