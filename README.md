@@ -19,6 +19,10 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
    npm install
    ```
 
+3. **Configure environment variables**  
+   - Copy the example file:  
+     ```bash
+     cp .env.example .env.local
      ```  
    - Fill in the required values in `.env.local` (API URL, authentication cookie names, Cloudinary credentials, Stripe/Razorpay keys, analytics keys, etc.).
 
@@ -36,10 +40,6 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
   ```
 
 ## Scripts
-| Script | Description |
-|--------|-------------|
-| `dev`   | Starts the Next.js development server. |
-| `build` | Generates an optimized production build. |
 | `start` | Runs the production build. |
 | `lint`  | Executes ESLint checks. |
 
