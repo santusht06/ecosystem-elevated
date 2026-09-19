@@ -3,6 +3,10 @@
 ## Description
 A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux Toolkit**, and a suite of utilities such as **React Hook Form**, **Framer Motion**, and **GSAP**. The project includes middleware for protected routes, security headers, and admin access control, and integrates analytics (PostHog, Google Analytics), error monitoring (Sentry), and payment gateways (Stripe, Razorpay).
 
+## Prerequisites
+- Node.js version 18 or later
+- npm (comes with Node)
+
 ## Installation
 1. **Clone the repository**  
    ```bash
@@ -15,10 +19,6 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
    npm install
    ```
 
-3. **Configure environment variables**  
-   - Copy the example file:  
-     ```bash
-     cp .env.example .env.local
      ```  
    - Fill in the required values in `.env.local` (API URL, authentication cookie names, Cloudinary credentials, Stripe/Razorpay keys, analytics keys, etc.).
 
