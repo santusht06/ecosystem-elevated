@@ -14,6 +14,8 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
    ```bash
    git clone <repository-url>
    cd ecosystem-elevated
+   ```
+
 2. **Install dependencies**  
    ```bash
    npm install
@@ -28,8 +30,6 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
 
 ## Usage
 - **Development server**  
-  ```bash
-  npm run dev
   ```  
   The app will be available at `http://localhost:3000`.
 
