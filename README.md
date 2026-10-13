@@ -30,8 +30,10 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
 
 ## Usage
 - **Development server**  
+  ```bash
+  npm run dev
   ```  
-  The app will be available at `http://localhost:3000`.
+  The app will be available at `[http://localhost:3000`.](http://localhost:3000`.)
 
 - **Build for production**  
   ```bash
@@ -44,8 +46,6 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
 |--------|-------------|
 | `dev`   | Starts the Next.js development server. |
 | `build` | Generates an optimized production build. |
-| `start` | Runs the production build. |
-| `lint`  | Executes ESLint checks. |
 
 ## Technologies
 - **Next.js** – React framework for server‑side rendering and static site generation.  
