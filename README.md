@@ -46,6 +46,8 @@ A modern web application built with **Next.js 15**, **Tailwind CSS**, **Redux To
 |--------|-------------|
 | `dev`   | Starts the Next.js development server. |
 | `build` | Generates an optimized production build. |
+| `start` | Runs the production build. |
+| `lint`  | Executes ESLint checks. |
 
 ## Technologies
 - **Next.js** – React framework for server‑side rendering and static site generation.  
